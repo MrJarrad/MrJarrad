@@ -16,13 +16,13 @@ A parametric Three.js model of the hoverboard from Back to the Future Part II.
 
 A quick-draw game on my 404 page, inspired by the Café 80s arcade scene in Back to the Future Part II.
 
-### [Squish](https://github.com/MrJarrad/squish-app)
-
-A Mac app for compressing images, video and animation.
-
 ### [Capture](https://github.com/MrJarrad/capture-mac)
 
 A Mac menu bar app for collecting screenshots and recordings.
+
+### [Squish](https://github.com/MrJarrad/squish-app)
+
+A Mac app for compressing images, video and animation.
 
 ### [Discipline](https://github.com/MrJarrad/discipline-plugin)
 
