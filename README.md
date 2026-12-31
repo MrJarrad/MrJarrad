@@ -8,6 +8,14 @@ A Figma-to-code toolkit that helps design teams build with AI using their own de
 
 A visual CMS in development for editing a website and its design system on the pages themselves.
 
+### [Hoverboard](https://github.com/MrJarrad/hoverboard)
+
+A parametric Three.js model of the hoverboard from Back to the Future Part II.
+
+### [Outatime](https://github.com/MrJarrad/outatime)
+
+A quick-draw game on my 404 page, inspired by the Café 80s arcade scene in Back to the Future Part II.
+
 ### [Squish](https://github.com/MrJarrad/squish-app)
 
 A Mac app for compressing images, video and animation.
@@ -19,11 +27,3 @@ A Mac menu bar app for collecting screenshots and recordings.
 ### [Discipline](https://github.com/MrJarrad/discipline-plugin)
 
 A Claude plugin that turns repeated instructions into workflows for design, build and review.
-
-### [Hoverboard](https://github.com/MrJarrad/hoverboard)
-
-A parametric Three.js model of the hoverboard from Back to the Future Part II.
-
-### [Outatime](https://github.com/MrJarrad/outatime)
-
-A quick-draw game on my 404 page, inspired by the Café 80s arcade scene in Back to the Future Part II.
