@@ -4,6 +4,10 @@ I’m Jarrad Harvey. This is where I share the tools and experiments I build. My
 
 A Figma-to-code toolkit that helps design teams build with AI using their own design system.
 
+### [Tally](https://github.com/MrJarrad/tally-analytics)
+
+Cookieless website analytics in development, for understanding how a site performs and deciding what to improve.
+
 ### [Canvas](https://github.com/MrJarrad/canvas-editor)
 
 A visual CMS in development for editing a website and its design system on the pages themselves.
